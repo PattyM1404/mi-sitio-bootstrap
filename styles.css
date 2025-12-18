@@ -1,0 +1,28 @@
+body {
+    background-color: #f5f5f5;
+}
+
+.btn-primary {
+    background-color: #ff5733;
+    border: none;
+    transition: transform 0.3s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.1);
+}
+
+.card {
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    h1 {
+        color: #ff5733;
+    }
+}
